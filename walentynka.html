@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>Walentynka</title>
+
+<style>
+    body {
+        background-color: #ffdde1;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 100px;
+    }
+
+    h1 {
+        font-size: 40px;
+        color: #d1005b;
+    }
+
+    button {
+        padding: 15px 25px;
+        font-size: 20px;
+        margin: 20px;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+    }
+
+    #tak {
+        background-color: #ff4d6d;
+        color: white;
+    }
+
+    #nie {
+        background-color: #444;
+        color: white;
+        position: absolute;
+    }
+</style>
+</head>
+<body>
+
+<h1>Czy zostaniesz moją walentynką? ❤️</h1>
+
+<button id="tak" onclick="takKlik()">TAK</button>
+<button id="nie" onmouseover="uciekaj()">NIE</button>
+
+<script>
+function takKlik() {
+    document.body.innerHTML = "<h1>Kocham cię Martynka ❤️ !(bardzo bardzo) </h1>";
+}
+
+function uciekaj() {
+    const button = document.getElementById("nie");
+    const x = Math.random() * window.innerWidth;
+    const y = Math.random() * window.innerHeight;
+    button.style.left = x + "px";
+    button.style.top = y + "px";
+}
+</script>
+
+</body>
+</html>
